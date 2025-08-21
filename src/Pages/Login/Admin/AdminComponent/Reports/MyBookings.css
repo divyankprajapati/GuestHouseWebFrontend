@@ -1,0 +1,34 @@
+.ReportDate{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.ReportContainer{
+    width: 800px;
+    margin: auto;
+    background-color: red;
+}
+.date-box{
+    display:flex;
+    flex-direction: column;
+}
+.report-btn button{
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+.report-btn-first{
+    background-color: rgb(106, 52, 156);
+    color: white;
+}
+.report-btn-third{
+    color: white;
+    background-color: rgb(30, 121, 68);
+}
+.bookings-table{
+    margin-top: 30px;
+}
+.filter-2{
+    justify-content: start;
+}

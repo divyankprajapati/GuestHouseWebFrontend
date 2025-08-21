@@ -1,0 +1,160 @@
+.User-container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+.Navbar{
+    position: fixed;    
+    z-index: 10;
+    right: 0px;
+    width: 80%;
+    height: 80px;
+    padding-top: 10px;
+    padding-left: 45px;
+    background-color: rgb(70, 119, 209);
+    overflow: hidden;
+    color: white;
+}
+.Logout{
+   position: absolute;
+   right: 20px;
+   top: 22px;
+   color: red;
+   cursor: pointer;
+   font-size: 20px;
+}
+.nav-Icon{
+    font-size: 30px;
+    padding-right: 10px;
+}
+.item{
+    display: flex;
+    align-items: center;
+}
+.item p{
+    padding-top:15px ;
+}
+
+/*-----Sidebar------*/
+
+.sidebar-Item{
+    position: fixed;
+    left: 0;
+    z-index: 30;
+    width: 20%;
+    height: 100vh;
+    box-shadow: 1px 1px 3px black;
+    background-color: white;
+}
+.sidebar-Item p{
+    font-family: sans-serif;
+    font-weight: 100;
+    padding: 30px;
+    font-size: 20px;
+    font-weight: 800;
+    box-shadow: 1px 0px 3px black;
+}
+
+.GH-book{
+    box-shadow: 0px 2px 3px 1px black;
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: aquamarine;
+    padding-left: 50px;
+    cursor: pointer;
+}
+.GH-book:hover{
+    background-color: rgb(31, 175, 175);
+}
+.icon{
+    width: 15px;
+    margin-right:10px ;
+}
+.Log-out{
+    position: absolute;
+    bottom: 20px;
+    left: 40px;
+    font-size: 20px;
+    color: red;
+    font-weight: 900;
+    cursor: pointer;
+}
+.Log-out-icon{
+    padding-right: 10px;
+}
+
+.abc{
+    position: absolute;
+    top: 100px;
+    left:350px;
+    overflow: hidden;
+}
+.GH-book.active {
+  background-color: rgb(40, 211, 211); /* highlighted color */
+  border-left: 5px solid #007bff;
+  font-weight: bold;
+}
+
+ /* 🔻 Media Query: Responsive Sidebar */
+@media (max-width: 1102px) {
+  .sidebar-Item {
+    width: 60px;
+  }
+
+  .sidebar-name {
+    display: none;
+  }
+
+  .GH-book {
+    padding: 15px 0;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .Log-out {
+    left: 10px;
+    font-size: 16px;
+  }
+
+  .Log-out-icon {
+    padding: 0;
+  }
+
+  .Navbar {
+    width: calc(100% - 60px);
+    padding-left: 80px;
+  }
+
+  .abc {
+    left: 70px;
+    width: calc(100% - 80px);
+  }
+  .bookings-table{
+     display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width:800px) {
+    .form-title{
+        text-align: start;
+    }
+    .progress-indicator{
+        display: block;
+        margin: 20px;
+    }
+    .step{
+        margin-bottom: 20px;
+    }
+    .item {
+    position: absolute;
+    left: 10px;
+}
+}
+
+
+

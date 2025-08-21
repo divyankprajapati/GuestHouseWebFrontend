@@ -1,0 +1,241 @@
+/* Responsive container */
+.Booking-Countainer {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 20px auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Responsive table wrapper */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Booking table styles */
+.bookings-table,
+.Booking-table1 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  min-width: 700px;
+  background-color: #fafafa;
+}
+
+.bookings-table th,
+.bookings-table td,
+.Booking-table1 th,
+.Booking-table1 td {
+  padding: 12px 16px;
+  border: 1px solid #e1e1e1;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.bookings-table th,
+.Booking-table1 th {
+  background-color: #f6f6f6;
+  font-weight: 600;
+}
+
+.bookings-table td.actions,
+.Booking-table1 td.actions {
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .Booking-Countainer {
+    padding: 12px;
+    max-width: 100vw;
+  }
+  .bookings-table,
+  .Booking-table1 {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .Booking-Countainer {
+    padding: 5px;
+  }
+  .form-container {
+    padding: 10px;
+    max-width: 100vw;
+  }
+  .bookings-table,
+  .Booking-table1 {
+    min-width: 500px;
+    font-size: 13px;
+  }
+  .filters, .date, .btn-2 {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* Keep existing styles for forms, buttons, etc. */
+.date {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 20px;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: start;
+}
+.date-box label {
+  margin-right: 10px;
+  font-weight: 800;
+}
+.btn-1 {
+  display: flex;
+  justify-content: start;
+  gap: 30px;
+  border: none;
+  border-radius: 10px;
+}
+.btn-1-button {
+  padding: 3px 15px;
+  background-color: rgb(93, 10, 126);
+  color: white;
+  box-shadow: 2px 2px 2px 2px black;
+  border-radius: 10px;
+}
+.btn-1 button:hover {
+  transform: scale(1.01);
+}
+.form-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 20px auto;
+}
+.form-label {
+  font-weight: 500;
+}
+.btn-update {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: white;
+}
+.btn-update:hover {
+  background-color: #5a369e;
+  border-color: #5a369e;
+}
+.btn-cancel {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+  width: fit-content;
+}
+.btn-cancel:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+}
+.input-group .form-control {
+  border-right: none;
+}
+.input-group-text {
+  cursor: pointer;
+  background-color: #e9ecef;
+  border-left: none;
+}
+.Update-Table {
+  display: flex;
+  margin: 0;
+}
+.btn-2 {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.btn-2 button {
+  background-color: rgb(35, 39, 240);
+  color: white;
+  border-radius: 10px;
+  padding: 5px 40px;
+}
+
+
+
+
+
+.edit-form-container {
+  background-color: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+  max-width: 600px;
+}
+
+.edit-form div {
+  margin-bottom: 10px;
+}
+
+.edit-form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.edit-form input,
+.edit-form select {
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.edit-form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+
+.edit-form-buttons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.edit-form-buttons button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-form-buttons button[type="submit"] {
+  background-color: #4CAF50; /* green */
+  color: white;
+}
+
+.edit-form-buttons button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+.edit-form-buttons button[type="button"] {
+  background-color: #f44336; /* red */
+  color: white;
+}
+
+.edit-form-buttons button[type="button"]:hover {
+  background-color: #d32f2f;
+}
+

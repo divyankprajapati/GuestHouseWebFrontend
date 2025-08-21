@@ -1,0 +1,18 @@
+.sidebar-Item .GH-book{
+    text-decoration: none;
+}
+.Logout{
+    position: absolute;
+    right: 20px;
+    top: 25px;
+}
+
+.GH-book.active {
+  background-color: rgb(50, 65, 65); /* highlighted color */
+  border-left: 5px solid #13181d;
+  font-weight: bold;
+}
+
+
+
+
